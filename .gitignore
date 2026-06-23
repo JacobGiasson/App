@@ -1,6 +1,6 @@
+# Secrets
 .env
-log*
+
+# OS / editeur
 .DS_Store
-*.sql
-composer.lock
-vendor
+log*
